@@ -1,0 +1,4 @@
+[2026-04-08 06:18:55] [2] Undefined variable $totalAmount in C:\xampp\htdocs\practical7\exercise\exercise_path1.php on line 28
+[2026-04-08 06:18:55] [2] Undefined variable $array in C:\xampp\htdocs\practical7\exercise\exercise_path1.php on line 29
+[2026-04-08 06:18:55] [2] Trying to access array offset on value of type null in C:\xampp\htdocs\practical7\exercise\exercise_path1.php on line 29
+[2026-04-08 06:18:55] Exception: Call to undefined function calculateResult()

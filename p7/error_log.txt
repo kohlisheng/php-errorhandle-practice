@@ -1,0 +1,2 @@
+[2026-04-08 05:32:46] [2] Undefined variable $nonexistentVariable in C:\xampp\htdocs\practical7\simulate_errors.php on line 5
+[2026-04-08 05:32:46] Exception: Division by zero
